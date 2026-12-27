@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="lab-token" content="__TOKEN__"><title>jun-auth-lab</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head>
+<body>
+<header><div class="brand"><div class="logo">J<span>·</span></div><div><b>jun-auth-lab</b><small>AUTHENTICATION RESEARCH</small></div></div><div class="host"><i></i> localhost:8766</div></header>
+<div class="shell">
+<aside class="sidebar"><div class="nav-title">認証ラボ</div>
+<nav id="navigation" aria-label="実験一覧">
+<button class="nav active" data-lab="password">パスワード認証</button>
+<button class="nav" data-lab="hmac">HMAC・改ざん検知</button>
+<button class="nav" data-lab="session">Cookie・セッション</button>
+<button class="nav" data-lab="jwt">JWT署名・期限</button>
+<button class="nav" data-lab="refresh">Refresh Token</button>
+<button class="nav" data-lab="xss">XSS防御</button>
+<button class="nav" data-lab="csrf">CSRF防御</button>
+<button class="nav" data-lab="origin">Origin・CORS</button>
+<button class="nav" data-lab="authz">認証と認可</button>
+<button class="nav" data-lab="signature">公開鍵・チャレンジ</button>
+<button class="nav" data-lab="passkey">WebAuthn・パスキー</button>
+</nav><div class="sidebar-note"><b>ローカル研究専用</b><p>架空アカウントのみ。通信・鍵・トークンを学ぶための環境です。</p></div></aside>
+<main>
+<section class="hero"><div><h1 id="title">パスワード認証</h1><p id="description">同じパスワードでも、ソルトが異なると保存ハッシュが変わる。</p></div><span id="kind" class="chip">実際の暗号計算</span></section>
+<section class="panel action-panel">
+<div class="section-head"><h2>実験を操作</h2><span class="tag" id="state">待機中</span></div>
+<p id="instruction" class="muted">実際の認証情報は入力しません。</p>
+<div id="actions" class="actions"></div>
+<p id="message" role="status" aria-live="polite" class="muted message">実験を開始してください。</p>
+<div id="sample-panel" class="sample" hidden><b>安全な表示プレビュー</b><pre id="sample"></pre><small>文字列はHTMLとして解釈せずに表示しています。</small></div>
+</section>
+<div class="columns">
+<section class="panel timeline-panel"><div class="section-head"><h2>処理フロー</h2><span id="stepcount" class="small">未実行</span></div><ol class="timeline" id="steps"><li class="placeholder">実験を実行すると処理結果がここに表示されます。</li></ol></section>
+<section class="panel evidence-panel"><div class="section-head"><h2>観測データ</h2><span class="small">JSON</span></div><pre id="evidence" tabindex="0">未実行</pre><p class="small muted">実験データのみ。秘密鍵や有効な認証トークンは出力しません。</p></section>
+</div>
+<section class="panel knowledge"><h2>理解のポイント</h2><p id="point"></p><div class="quiz"><b id="question"></b><div id="choices" class="actions"></div><p id="answer" role="status"></p></div></section>
+<footer>v0.1.0 · 研究用プロトタイプ · 外部API・AI・アクセスログなし</footer>
+</main></div></body></html>
